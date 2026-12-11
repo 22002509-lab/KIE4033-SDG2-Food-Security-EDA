@@ -1,0 +1,4 @@
+data/*.csv
+!data/area_regions.csv
+.ipynb_checkpoints/
+__pycache__/
