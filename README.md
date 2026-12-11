@@ -26,8 +26,8 @@ All estimates are equally weighted across areas, not population-weighted global 
 FAO FAOSTAT, Suite of Food Security Indicators (supplied CSV export): https://www.fao.org/faostat/en/#data/FS . Verify the original source, download date and redistribution terms before publishing the data. If redistribution is not permitted, omit the ZIP and provide acquisition instructions instead.
 
 ## Group members
-- Muhammad Danish Wafiy Bin Mohamad Nawawi (22002509/2)
-- [Name / matric number]
+- [MUHAMMAD DANISH WAFIY BIN MOHAMAD NAWAWI / 22002509/2]
+- [NUR FARHAN MU’IZZUDDIN BIN MOHD JAAFAR / 22002097/2]
 
 ## Open in Google Colab
 [Open notebook](https://colab.research.google.com/github/22002509-lab/KIE4033-SDG2-Food-Security-EDA/blob/main/SDG2_Food_Security_EDA.ipynb)
