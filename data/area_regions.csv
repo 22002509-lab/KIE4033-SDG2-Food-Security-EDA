@@ -1,0 +1,204 @@
+Area Code,M49 Code,Area,Continent
+2,'004,Afghanistan,Asia
+3,'008,Albania,Europe
+4,'012,Algeria,Africa
+5,'016,American Samoa,Oceania
+6,'020,Andorra,Europe
+7,'024,Angola,Africa
+8,'028,Antigua and Barbuda,Americas
+9,'032,Argentina,Americas
+1,'051,Armenia,Asia
+10,'036,Australia,Oceania
+11,'040,Austria,Europe
+52,'031,Azerbaijan,Asia
+12,'044,Bahamas,Americas
+13,'048,Bahrain,Asia
+16,'050,Bangladesh,Asia
+14,'052,Barbados,Americas
+57,'112,Belarus,Europe
+255,'056,Belgium,Europe
+23,'084,Belize,Americas
+53,'204,Benin,Africa
+17,'060,Bermuda,Americas
+18,'064,Bhutan,Asia
+19,'068,Bolivia (Plurinational State of),Americas
+80,'070,Bosnia and Herzegovina,Europe
+20,'072,Botswana,Africa
+21,'076,Brazil,Americas
+26,'096,Brunei Darussalam,Asia
+27,'100,Bulgaria,Europe
+233,'854,Burkina Faso,Africa
+29,'108,Burundi,Africa
+35,'132,Cabo Verde,Africa
+115,'116,Cambodia,Asia
+32,'120,Cameroon,Africa
+33,'124,Canada,Americas
+37,'140,Central African Republic,Africa
+39,'148,Chad,Africa
+40,'152,Chile,Americas
+96,'344,China; Hong Kong SAR,Asia
+128,'446,China; Macao SAR,Asia
+41,'156,China; mainland,Asia
+214,'158,China; Taiwan Province of,Asia
+44,'170,Colombia,Americas
+45,'174,Comoros,Africa
+46,'178,Congo,Africa
+47,'184,Cook Islands,Oceania
+48,'188,Costa Rica,Americas
+107,'384,Côte d'Ivoire,Africa
+98,'191,Croatia,Europe
+49,'192,Cuba,Americas
+50,'196,Cyprus,Asia
+167,'203,Czechia,Europe
+116,'408,Democratic People's Republic of Korea,Asia
+250,'180,Democratic Republic of the Congo,Africa
+54,'208,Denmark,Europe
+72,'262,Djibouti,Africa
+55,'212,Dominica,Americas
+56,'214,Dominican Republic,Americas
+58,'218,Ecuador,Americas
+59,'818,Egypt,Africa
+60,'222,El Salvador,Americas
+61,'226,Equatorial Guinea,Africa
+178,'232,Eritrea,Africa
+63,'233,Estonia,Europe
+209,'748,Eswatini,Africa
+238,'231,Ethiopia,Africa
+66,'242,Fiji,Oceania
+67,'246,Finland,Europe
+68,'250,France,Europe
+70,'258,French Polynesia,Oceania
+74,'266,Gabon,Africa
+75,'270,Gambia,Africa
+73,'268,Georgia,Asia
+79,'276,Germany,Europe
+81,'288,Ghana,Africa
+84,'300,Greece,Europe
+85,'304,Greenland,Americas
+86,'308,Grenada,Americas
+89,'320,Guatemala,Americas
+90,'324,Guinea,Africa
+175,'624,Guinea-Bissau,Africa
+91,'328,Guyana,Americas
+93,'332,Haiti,Americas
+95,'340,Honduras,Americas
+97,'348,Hungary,Europe
+99,'352,Iceland,Europe
+100,'356,India,Asia
+101,'360,Indonesia,Asia
+102,'364,Iran (Islamic Republic of),Asia
+103,'368,Iraq,Asia
+104,'372,Ireland,Europe
+105,'376,Israel,Asia
+106,'380,Italy,Europe
+109,'388,Jamaica,Americas
+110,'392,Japan,Asia
+112,'400,Jordan,Asia
+108,'398,Kazakhstan,Asia
+114,'404,Kenya,Africa
+83,'296,Kiribati,Oceania
+118,'414,Kuwait,Asia
+113,'417,Kyrgyzstan,Asia
+120,'418,Lao People's Democratic Republic,Asia
+119,'428,Latvia,Europe
+121,'422,Lebanon,Asia
+122,'426,Lesotho,Africa
+123,'430,Liberia,Africa
+124,'434,Libya,Africa
+126,'440,Lithuania,Europe
+256,'442,Luxembourg,Europe
+129,'450,Madagascar,Africa
+130,'454,Malawi,Africa
+131,'458,Malaysia,Asia
+132,'462,Maldives,Asia
+133,'466,Mali,Africa
+134,'470,Malta,Europe
+127,'584,Marshall Islands,Oceania
+136,'478,Mauritania,Africa
+137,'480,Mauritius,Africa
+138,'484,Mexico,Americas
+145,'583,Micronesia (Federated States of),Oceania
+141,'496,Mongolia,Asia
+273,'499,Montenegro,Europe
+143,'504,Morocco,Africa
+144,'508,Mozambique,Africa
+28,'104,Myanmar,Asia
+147,'516,Namibia,Africa
+148,'520,Nauru,Oceania
+149,'524,Nepal,Asia
+150,'528,Netherlands (Kingdom of the),Europe
+153,'540,New Caledonia,Oceania
+156,'554,New Zealand,Oceania
+157,'558,Nicaragua,Americas
+158,'562,Niger,Africa
+159,'566,Nigeria,Africa
+160,'570,Niue,Oceania
+154,'807,North Macedonia,Europe
+162,'578,Norway,Europe
+221,'512,Oman,Asia
+165,'586,Pakistan,Asia
+180,'585,Palau,Oceania
+299,'275,Palestine,Asia
+166,'591,Panama,Americas
+168,'598,Papua New Guinea,Oceania
+169,'600,Paraguay,Americas
+170,'604,Peru,Americas
+171,'608,Philippines,Asia
+173,'616,Poland,Europe
+174,'620,Portugal,Europe
+177,'630,Puerto Rico,Americas
+179,'634,Qatar,Asia
+117,'410,Republic of Korea,Asia
+146,'498,Republic of Moldova,Europe
+183,'642,Romania,Europe
+185,'643,Russian Federation,Europe
+184,'646,Rwanda,Africa
+188,'659,Saint Kitts and Nevis,Americas
+189,'662,Saint Lucia,Americas
+191,'670,Saint Vincent and the Grenadines,Americas
+244,'882,Samoa,Oceania
+193,'678,Sao Tome and Principe,Africa
+194,'682,Saudi Arabia,Asia
+195,'686,Senegal,Africa
+272,'688,Serbia,Europe
+196,'690,Seychelles,Africa
+197,'694,Sierra Leone,Africa
+200,'702,Singapore,Asia
+199,'703,Slovakia,Europe
+198,'705,Slovenia,Europe
+25,'090,Solomon Islands,Oceania
+201,'706,Somalia,Africa
+202,'710,South Africa,Africa
+277,'728,South Sudan,Africa
+203,'724,Spain,Europe
+38,'144,Sri Lanka,Asia
+276,'729,Sudan,Africa
+207,'740,Suriname,Americas
+210,'752,Sweden,Europe
+211,'756,Switzerland,Europe
+212,'760,Syrian Arab Republic,Asia
+208,'762,Tajikistan,Asia
+216,'764,Thailand,Asia
+176,'626,Timor-Leste,Asia
+217,'768,Togo,Africa
+218,'772,Tokelau,Oceania
+219,'776,Tonga,Oceania
+220,'780,Trinidad and Tobago,Americas
+222,'788,Tunisia,Africa
+223,'792,Türkiye,Asia
+213,'795,Turkmenistan,Asia
+227,'798,Tuvalu,Oceania
+226,'800,Uganda,Africa
+230,'804,Ukraine,Europe
+225,'784,United Arab Emirates,Asia
+229,'826,United Kingdom of Great Britain and Northern Ireland,Europe
+215,'834,United Republic of Tanzania,Africa
+231,'840,United States of America,Americas
+234,'858,Uruguay,Americas
+235,'860,Uzbekistan,Asia
+155,'548,Vanuatu,Oceania
+236,'862,Venezuela (Bolivarian Republic of),Americas
+237,'704,Viet Nam,Asia
+249,'887,Yemen,Asia
+251,'894,Zambia,Africa
+181,'716,Zimbabwe,Africa
